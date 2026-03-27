@@ -1,90 +1,111 @@
 export const BLOG_POSTS = [
   {
-    id: 'building-scalable-mern-applications',
-    title: "Building Scalable MERN Applications",
-    excerpt: "Lessons learned from deploying production-ready applications with the MERN stack.",
-    date: "May 15, 2025",
-    category: "Development",
+    id: 'using-ai-for-sales-operations',
+    title: "Using AI in Sales Operations Without Losing the Human Touch",
+    excerpt: "How I use AI to speed up prospecting, follow-ups, and reporting while keeping conversations personal.",
+    date: "March 02, 2026",
+    category: "Sales Ops",
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=2070&auto=format&fit=crop",
     content: `
-# Building Scalable MERN Applications
+# Using AI in Sales Operations Without Losing the Human Touch
 
-When I first started building with the MERN stack (MongoDB, Express, React, Node.js), everything seemed straightforward. But as soon as user traffic increased, I realized that "it works on my machine" is not a strategy.
+My background started in engineering, but my day-to-day work now sits in growth and operations. One thing became clear quickly: sales teams spend too much time on repetitive work and too little time on meaningful conversations.
 
-## 1. Database Indexing is Non-Negotiable
+AI helped me fix that, but only when used with clear boundaries.
 
-MongoDB is powerful, but without proper indexing, your queries will crawl. I learned this the hard way when an aggregation pipeline took 5 seconds to execute. By simply adding compound indexes on frequently queried fields, I reduced execution time to 50ms.
+## 1. Use AI for research, not final messaging
 
-\`\`\`javascript
-// Example of creating an index in Mongoose
-schema.index({ status: 1, createdAt: -1 });
-\`\`\`
+I use AI to gather context on industries, common pain points, and company positioning. But final outreach is still written by a human. This keeps relevance high and tone natural.
 
-## 2. Stateless Authentication
+## 2. Build a simple qualification framework
 
-Switching from session-based auth to JWT (JSON Web Tokens) allowed my applications to scale horizontally. Statefulness is the enemy of scalability.
+Before automation, define what a good lead looks like. My checklist includes business stage, urgency, fit, and response signals. AI can score these quickly, but your framework must come first.
 
-## 3. Caching with Redis
+## 3. Automate follow-ups, not relationships
 
-Not every request needs to hit the database. Implementing Redis for caching frequently accessed data (like user profiles or product lists) reduced database load by 40%.
+Automated reminders and sequences prevent dropped leads. Relationship-building still depends on empathy and timing, so I treat automation as a reminder system, not a replacement for judgment.
 
 ## Conclusion
 
-Scalability isn't just about adding more servers; it's about writing efficient code and using the right tools for the job.
+AI in sales ops works best when it removes admin load and gives people more time to listen, understand, and solve real business problems.
     `
   },
   {
-    id: 'from-tech-to-business',
-    title: "From Tech to Business: My Journey",
-    excerpt: "My journey transitioning from pure coding to understanding business operations.",
-    date: "April 22, 2025",
-    category: "Business",
+    id: 'from-engineering-to-business-roles',
+    title: "From Engineering to Business Roles: What Actually Changed",
+    excerpt: "A practical look at moving from coding-heavy work to growth, sales, and operations ownership.",
+    date: "February 17, 2026",
+    category: "Career Transition",
     readTime: "4 min read",
     image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=2032&auto=format&fit=crop",
     content: `
-# From Code to Customers
+# From Engineering to Business Roles
 
-I started as a pure "techie". I loved algorithms, clean code, and optimizing build times. But when I co-founded Alpha Intern, I realized that the best code in the world doesn't matter if no one uses it.
+I did not leave my technical background behind. I changed where I apply it.
 
-## The Mental Shift
+In engineering, I focused on system performance. In business roles, I focus on growth performance, delivery reliability, and customer outcomes.
 
-Business isn't just "selling". It's about solving problems. As engineers, we solve technical problems. As entrepreneurs, we solve human problems.
+## What changed in my day-to-day
 
-### Key Lessons:
-1. **Empathy is better than logic.** (Sometimes)
-2. **Speed of execution > Perfection.**
-3. **Sales is just debugging human needs.**
+1. I now spend more time in customer and stakeholder conversations.
+2. I translate fuzzy goals into process and ownership.
+3. I use AI and automation to reduce manual admin work.
 
-## Bridging the Gap
+## What stayed the same
 
-My background in CS helped me understand the "how", but business taught me the "why". Now, when I write code, I'm not just thinking about complexity; I'm thinking about ROI.
+1. Structured problem-solving.
+2. Clarity in documentation.
+3. Strong execution discipline.
+
+## Advice for similar transitions
+
+If you are moving from tech to non-tech roles, do not hide your technical skills. Reposition them as leverage:
+
+1. Show how you improve speed and quality of business workflows.
+2. Share metrics and outcomes, not tools alone.
+3. Demonstrate communication and ownership, not just technical depth.
     `
   },
   {
-    id: 'teaching-1000-students',
-    title: "Teaching 1000+ Students",
-    excerpt: "What I learned about mentorship and the most common pitfalls for beginners.",
-    date: "March 10, 2025",
-    category: "Education",
+    id: 'ai-automation-playbook-for-non-tech-teams',
+    title: "An AI + Automation Playbook for Non-Tech Teams",
+    excerpt: "A simple framework to choose the right tasks for automation and avoid overengineering.",
+    date: "January 25, 2026",
+    category: "Operations",
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=2070&auto=format&fit=crop",
     content: `
-# The Joy of Teaching
+# An AI + Automation Playbook for Non-Tech Teams
 
-Over the last two years, I've had the privilege of teaching web development to over 1000 students. It's been one of the most rewarding experiences of my life.
+Most teams do not need complex systems to start automation. They need consistency.
 
-## The "Tutorial Hell" Trap
+Here is the framework I use when helping non-tech teams adopt AI and automation.
 
-The #1 problem beginners face is getting stuck watching tutorials without building anything. My advice? **Build something ugly.** It doesn't matter if it breaks. Just build.
+## Step 1: Identify high-friction repetitive tasks
 
-## Simplifying Complex Concepts
+Pick tasks that happen weekly and follow similar patterns:
 
-Explaining Redux or the Event Loop to a beginner forces you to truly understand it yourself. Einstein said, "If you can't explain it simply, you don't understand it well enough."
+- lead enrichment
+- status updates
+- meeting summaries
+- reminder follow-ups
+
+## Step 2: Define one clear success metric
+
+Examples:
+
+- reduce reporting time from 3 hours to 45 minutes
+- improve response turnaround from 24 hours to 8 hours
+- cut dropped follow-ups by 50%
+
+## Step 3: Start with human-in-the-loop automation
+
+Use AI to draft and summarize. Keep final approval with a person. This gives speed without sacrificing quality.
 
 ## Conclusion
 
-Teaching has made me a better engineer. It forces me to question my own assumptions and constantly relearn the basics.
+Good automation is not about replacing people. It is about helping people do high-value work more consistently.
     `
   }
 ];

@@ -8,6 +8,10 @@ import { Send, MapPin, Phone, Mail, Linkedin, Github, Loader2 } from 'lucide-rea
 import emailjs from '@emailjs/browser'
 import ContactMesh from './3d/ContactMesh'
 
+const emailServiceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID
+const emailTemplateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID
+const emailPublicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
+
 export default function Contact() {
   const container = useRef(null)
   const [formState, setFormState] = useState({ name: '', email: '', message: '' })
@@ -17,10 +21,16 @@ export default function Contact() {
     e.preventDefault()
     setIsSubmitting(true)
 
+        if (!emailServiceId || !emailTemplateId || !emailPublicKey) {
+            alert('Contact form is not configured yet. Please add EmailJS environment variables in Vercel.')
+            setIsSubmitting(false)
+            return
+        }
+
     try {
       await emailjs.send(
-        'service_ntyfnjg',
-        'template_su5zqe6',
+                emailServiceId,
+                emailTemplateId,
         {
           from_name: formState.name,
           to_name: 'Bikash Bashyal',
@@ -29,7 +39,7 @@ export default function Contact() {
           message: formState.message,
           reply_to: formState.email,
         },
-        'T_8QB8ZRG6-5RgnyO'
+                emailPublicKey
       )
       
       alert('Message sent successfully!')
@@ -78,10 +88,10 @@ export default function Contact() {
             
             <div className="w-full md:w-1/2 space-y-8">
                 <h2 className="contact-reveal text-4xl md:text-5xl font-bold font-display text-white mb-8">
-                    Let&apos;s <span className="text-secondary">Collaborate</span>
+                    Let&apos;s <span className="text-secondary">Work Together</span>
                 </h2>
                 <p className="contact-reveal text-gray-300 text-lg">
-                    Always open to collaborate, brainstorm, or build with like-minded people. Whether you have a project in mind or just want to say hi, feel free to reach out.
+                    I&apos;m actively open to Sales Operations Analyst opportunities where AI and automation can improve pipeline quality, reporting speed, and team productivity. Reach out for full-time roles, contract opportunities, or collaborations.
                 </p>
 
                 <div className="contact-reveal space-y-6 pt-4">
@@ -117,10 +127,10 @@ export default function Contact() {
                 </div>
 
                 <div className="contact-reveal flex gap-4 pt-4">
-                    <a href="https://github.com/Bikash61" target="_blank" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all">
+                    <a href="https://github.com/Bikash61" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all">
                         <Github size={18} />
                     </a>
-                    <a href="https://www.linkedin.com/in/bikash-bashyal-74089125a/" target="_blank" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all">
+                    <a href="https://www.linkedin.com/in/bikash-bashyal-74089125a/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all">
                         <Linkedin size={18} />
                     </a>
                 </div>
@@ -154,7 +164,7 @@ export default function Contact() {
                         <label className="block text-sm font-bold text-gray-400 mb-2">Message</label>
                         <textarea 
                             className="w-full bg-dark border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-primary transition-colors h-32 resize-none"
-                            placeholder="Tell me about your project..."
+                            placeholder="Tell me about the role or project..."
                             value={formState.message}
                             onChange={(e) => setFormState({...formState, message: e.target.value})}
                             required

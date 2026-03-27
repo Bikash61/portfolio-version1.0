@@ -64,12 +64,12 @@ export default function Hero() {
         </h1>
         
         <p className="hero-sub text-xl md:text-2xl text-cream/80 font-body mb-8 max-w-2xl mx-auto">
-          Software Engineer | Business Development & Growth Enthusiast
+          Sales Operations Analyst transitioning from engineering, leveraging AI and automation for pipeline efficiency
         </p>
         
         <div className="flex flex-col md:flex-row gap-4 justify-center items-center mb-12">
-          <a href="#projects" className="hero-btn px-8 py-4 bg-secondary text-cream rounded-full font-bold hover:bg-primary hover:text-dark transition-all duration-300 text-lg shadow-lg shadow-secondary/20">
-            View Projects
+          <a href="#skills" className="hero-btn px-8 py-4 bg-secondary text-cream rounded-full font-bold hover:bg-primary hover:text-dark transition-all duration-300 text-lg shadow-lg shadow-secondary/20">
+            View Skills
           </a>
           <a href="#contact" className="hero-btn px-8 py-4 border border-cream/20 hover:border-primary text-cream rounded-full font-bold hover:bg-white/5 transition-all text-lg backdrop-blur-sm">
             Contact Me
@@ -77,8 +77,8 @@ export default function Hero() {
         </div>
 
         <div className="fixed left-8 bottom-8 hidden md:flex flex-col gap-6 mix-blend-difference z-50">
-           <a href="https://github.com/Bikash61" target="_blank" className="social-icon hover:text-primary transition-colors hover:scale-110 transform"><Github /></a>
-           <a href="https://www.linkedin.com/in/bikash-bashyal-74089125a/" target="_blank" className="social-icon hover:text-primary transition-colors hover:scale-110 transform"><Linkedin /></a>
+            <a href="https://github.com/Bikash61" target="_blank" rel="noopener noreferrer" className="social-icon hover:text-primary transition-colors hover:scale-110 transform"><Github /></a>
+            <a href="https://www.linkedin.com/in/bikash-bashyal-74089125a/" target="_blank" rel="noopener noreferrer" className="social-icon hover:text-primary transition-colors hover:scale-110 transform"><Linkedin /></a>
            <a href="mailto:bashyalb96@gmail.com" className="social-icon hover:text-primary transition-colors hover:scale-110 transform"><Mail /></a>
         </div>
       </div>

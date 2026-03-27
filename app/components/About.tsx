@@ -69,13 +69,13 @@ export default function About() {
                 
                 <div className="about-content space-y-4 text-cream/80 font-body text-lg leading-relaxed">
                     <p>
-                        I&apos;m Bikash Bashyal, a B.Tech Computer Science student who found his passion not just in technology, but in creating, selling, and scaling ideas that make an impact. My journey began with tech competitions like the International Computer Olympiad (Finalist, 2019), but over time, I discovered my real excitement lies in entrepreneurship and business development.
+                        I&apos;m Bikash Bashyal, a builder who started in software engineering and moved into revenue and operations execution. I&apos;m now focused on Sales Operations Analyst roles where process quality, pipeline visibility, and execution speed directly impact revenue outcomes.
                     </p>
                     <p>
-                        During college, I co-founded a startup Alpha Intern, learned the value of execution, and realized how powerful it is to combine tech knowledge with business thinking.
+                        During my startup journey at Alpha Intern, I learned how to turn ideas into adoption through CRM discipline, funnel improvements, cross-functional coordination, and accountable delivery ownership.
                     </p>
                     <p>
-                         Currently, I&apos;m learning sales, marketing, and startup growth to build strong foundations for future ventures.
+                         Today, I leverage AI tools and workflow automation for prospecting, reporting, and operations so teams can spend less time on repetitive work and more time on decisions and relationships.
                     </p>
                 </div>
 
@@ -83,7 +83,7 @@ export default function About() {
                     {[
                         { label: 'Experience', value: '2+ Years' },
                         { label: 'Students Taught', value: '1000+' },
-                        { label: 'Projects', value: '6+' },
+                        { label: 'Startup', value: 'Co-founded Alpha Intern' },
                         { label: 'Olympiad', value: 'Finalist' }
                     ].map((stat, i) => (
                         <div key={i} className="stat-item p-4 bg-white/5 rounded-xl border border-white/5 hover:border-primary/50 transition-colors">

@@ -9,41 +9,41 @@ import { Briefcase, Calendar, MapPin } from 'lucide-react'
 const experiences = [
   {
     company: "Alpha Intern",
-    role: "Business Dev. & Operations Lead",
+        role: "Business Dev. & Operations Lead",
     duration: "July 2023 - May 2025",
     location: "Haryana, India",
     responsibilities: [
-      "Co-founded and scaled a tech startup, leading business development and strategies.",
-      "Developed growth strategies driving user acquisition and market penetration.",
-      "Managed end-to-end product operations from ideation to delivery.",
-      "Conducted sales presentations and maintained client relationships."
+            "Co-founded and scaled a tech startup, leading business development and strategies.",
+            "Developed growth strategies driving user acquisition and market penetration.",
+            "Managed end-to-end product operations from ideation to delivery.",
+            "Conducted sales presentations and maintained client relationships."
     ],
-    tech: ["Strategy", "Sales", "Operations", "Leadership"]
+        tech: ["Strategy", "Sales", "Operations", "Leadership"]
   },
   {
     company: "The Quality SEO Pvt Ltd",
-    role: "Backend Development Intern",
+        role: "Backend Development Intern",
     duration: "May 2025 - July 2025",
     location: "Rupandehi, Nepal",
     responsibilities: [
-      "Backend development using Node.js and Express.js.",
-      "API development and database management.",
-      "Worked with REST APIs and microservices architecture.",
-      "Collaborated on scalable backend solutions."
+            "Backend development using Node.js and Express.js.",
+            "API development and database management.",
+            "Worked with REST APIs and microservices architecture.",
+            "Collaborated on scalable backend solutions."
     ],
-    tech: ["Node.js", "Express.js", "MongoDB", "REST API"]
+        tech: ["Node.js", "Express.js", "MongoDB", "REST API"]
   },
   {
      company: "Network Freelancer",
-     role: "Freelance Developer",
+         role: "Freelance Developer",
      duration: "Ongoing",
      location: "Remote",
      responsibilities: [
-        "Completed projects worth more than INR 1 million with team.",
-        "Delivering full-stack solutions for diverse clients.",
-        "Managing project lifecycles and client communications."
+                "Completed projects worth more than INR 1 million with team.",
+                "Delivering full-stack solutions for diverse clients.",
+                "Managing project lifecycles and client communications."
      ],
-     tech: ["Full Stack", "MERN", "Project Management"]
+         tech: ["Full Stack", "MERN", "Project Management"]
   }
 ]
 

@@ -4,32 +4,32 @@ import { useRef } from 'react'
 import { gsap } from '@/lib/gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
-import { Trophy, Users, Star, Award } from 'lucide-react'
+import { Trophy, Users, TrendingUp, Award } from 'lucide-react'
 
 const achievements = [
   {
-    icon: <Trophy size={32} />,
-    title: "Olympiad Finalist",
-    desc: "International Computer Olympiad 2019",
-    color: "text-amber-400"
+    icon: <TrendingUp size={32} />,
+    title: "Revenue-Focused Execution",
+    desc: "Supported INR 1M+ worth of client projects",
+    color: "text-emerald-400"
   },
   {
     icon: <Users size={32} />,
-    title: "1000+ Students",
-    desc: "Mentored in Web Development",
+    title: "1000+ Learners Enabled",
+    desc: "Led sessions on practical skills and execution",
     color: "text-blue-400"
   },
   {
-    icon: <Star size={32} />,
-    title: "6+ Projects",
-    desc: "Built Production Grade Apps",
+    icon: <Trophy size={32} />,
+    title: "AI-First Workflows",
+    desc: "Designed automations for outreach and reporting",
     color: "text-primary"
   },
   {
     icon: <Award size={32} />,
-    title: "Startup Founder",
-    desc: "Co-founded Alpha Intern",
-    color: "text-purple-400"
+    title: "Startup Operator",
+    desc: "Co-led growth and operations at Alpha Intern",
+    color: "text-amber-300"
   }
 ]
 

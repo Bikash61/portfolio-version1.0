@@ -28,7 +28,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           className="inline-flex items-center gap-2 text-primary hover:text-white transition-colors mb-8 group"
         >
           <ArrowLeft size={20} className="group-hover:-translate-x-1 transition-transform" />
-          Back to Articles
+          Back to Insights
         </Link>
         
         <header className="mb-12">

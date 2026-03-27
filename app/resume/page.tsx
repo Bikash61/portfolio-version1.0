@@ -12,11 +12,11 @@ export default function ResumePage() {
         style={{ minHeight: '297mm' }} // A4 height
       >
         {/* Header */}
-        <header className="border-b-2 border-green-700 pb-8 mb-8">
+        <header className="border-b-2 border-sky-700 pb-8 mb-8">
           <div className="flex flex-col md:flex-row justify-between items-start gap-6 md:gap-0">
             <div>
               <h1 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight uppercase">Bikash Bashyal</h1>
-              <p className="text-lg md:text-xl text-green-700 font-medium mt-1">Full Stack Developer</p>
+              <p className="text-lg md:text-xl text-sky-700 font-medium mt-1">Sales Operations Analyst | AI-Enabled Workflow Builder</p>
             </div>
             <div className="w-full md:w-auto text-left md:text-right space-y-2 text-sm">
               <div className="flex items-center justify-start md:justify-end gap-2 text-gray-600">
@@ -24,11 +24,11 @@ export default function ResumePage() {
                 <MapPin size={16} className="md:order-2" />
               </div>
               <div className="flex items-center justify-start md:justify-end gap-2 text-gray-600">
-                <a href="mailto:bashyalb96@gmail.com" className="hover:text-green-700 md:order-1">bashyalb96@gmail.com</a>
+                <a href="mailto:bashyalb96@gmail.com" className="hover:text-sky-700 md:order-1">bashyalb96@gmail.com</a>
                 <Mail size={16} className="md:order-2" />
               </div>
               <div className="flex items-center justify-start md:justify-end gap-2 text-gray-600">
-                <a href="tel:+9779867434929" className="hover:text-green-700 md:order-1">+977 9867434929</a>
+                <a href="tel:+9779867434929" className="hover:text-sky-700 md:order-1">+977 9867434929</a>
                 <Phone size={16} className="md:order-2" />
               </div>
               <div className="flex items-center justify-start md:justify-end gap-4 mt-2">
@@ -48,10 +48,20 @@ export default function ResumePage() {
           
           {/* Main Column */}
           <div className="md:col-span-2 space-y-8 print:col-span-2">
+
+            {/* Profile Summary */}
+            <section>
+              <h2 className="text-lg font-bold text-sky-800 uppercase border-b border-gray-200 pb-1 mb-4 flex items-center gap-2">
+                Profile
+              </h2>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                Sales Operations Analyst profile transitioning from software engineering with hands-on execution in CRM workflows, pipeline tracking, reporting, and client coordination. Brings AI and automation skills to reduce manual work, improve process consistency, and increase team responsiveness.
+              </p>
+            </section>
             
             {/* Experience */}
             <section>
-              <h2 className="text-lg font-bold text-green-800 uppercase border-b border-gray-200 pb-1 mb-4 flex items-center gap-2">
+              <h2 className="text-lg font-bold text-sky-800 uppercase border-b border-gray-200 pb-1 mb-4 flex items-center gap-2">
                 Experience
               </h2>
               
@@ -62,7 +72,7 @@ export default function ResumePage() {
                     <span className="text-xs font-semibold bg-gray-100 px-2 py-1 rounded text-gray-600">July 2023 - May 2025</span>
                   </div>
                   <div className="flex justify-between items-baseline mb-2">
-                    <p className="text-sm font-semibold text-green-700">Business Dev. & Operations Lead</p>
+                    <p className="text-sm font-semibold text-sky-700">Business Dev. & Operations Lead</p>
                     <span className="text-xs text-gray-500">Haryana, India</span>
                   </div>
                   <ul className="text-sm text-gray-600 space-y-1 list-disc list-outside ml-4">
@@ -78,7 +88,7 @@ export default function ResumePage() {
                     <span className="text-xs font-semibold bg-gray-100 px-2 py-1 rounded text-gray-600">May 2025 - July 2025</span>
                   </div>
                   <div className="flex justify-between items-baseline mb-2">
-                    <p className="text-sm font-semibold text-green-700">Backend Development Intern</p>
+                    <p className="text-sm font-semibold text-sky-700">Backend Development Intern</p>
                     <span className="text-xs text-gray-500">Rupandehi, Nepal</span>
                   </div>
                   <ul className="text-sm text-gray-600 space-y-1 list-disc list-outside ml-4">
@@ -94,7 +104,7 @@ export default function ResumePage() {
                     <span className="text-xs font-semibold bg-gray-100 px-2 py-1 rounded text-gray-600">Ongoing</span>
                   </div>
                   <div className="flex justify-between items-baseline mb-2">
-                    <p className="text-sm font-semibold text-green-700">Full Stack Developer</p>
+                    <p className="text-sm font-semibold text-sky-700">Full Stack Developer</p>
                     <span className="text-xs text-gray-500">Remote</span>
                   </div>
                   <ul className="text-sm text-gray-600 space-y-1 list-disc list-outside ml-4">
@@ -106,39 +116,6 @@ export default function ResumePage() {
               </div>
             </section>
 
-            {/* Projects */}
-            <section>
-              <h2 className="text-lg font-bold text-green-800 uppercase border-b border-gray-200 pb-1 mb-4">
-                Key Projects
-              </h2>
-              <div className="space-y-4">
-                <div>
-                   <div className="flex justify-between items-baseline">
-                      <h3 className="font-bold text-gray-900">Build Nexus</h3>
-                      <a href="https://github.com/smartbizhelper/nexus.git" className="text-xs text-blue-600 hover:underline">View Code</a>
-                   </div>
-                   <p className="text-xs text-gray-500 mb-1">Next.js, React, Node.js</p>
-                   <p className="text-sm text-gray-600">A comprehensive software development company product showcasing services and portfolio.</p>
-                </div>
-                <div>
-                   <div className="flex justify-between items-baseline">
-                      <h3 className="font-bold text-gray-900">Inventory Management System</h3>
-                      <a href="https://github.com/Bikash61/Inventory-Management-System" className="text-xs text-blue-600 hover:underline">View Code</a>
-                   </div>
-                   <p className="text-xs text-gray-500 mb-1">Python, Data Analysis</p>
-                   <p className="text-sm text-gray-600">Full-featured inventory system performing CRUD operations and data analytics.</p>
-                </div>
-                <div>
-                   <div className="flex justify-between items-baseline">
-                      <h3 className="font-bold text-gray-900">Movie Recommendation Engine</h3>
-                      <a href="https://github.com/Bikash61/Final-movie-recommend-system-" className="text-xs text-blue-600 hover:underline">View Code</a>
-                   </div>
-                   <p className="text-xs text-gray-500 mb-1">Machine Learning, Python</p>
-                   <p className="text-sm text-gray-600">AI-powered recommendation engine utilizing collaborative filtering algorithms.</p>
-                </div>
-              </div>
-            </section>
-
           </div>
 
           {/* Sidebar Column */}
@@ -146,38 +123,38 @@ export default function ResumePage() {
             
             {/* Skills */}
             <section>
-              <h2 className="text-lg font-bold text-green-800 uppercase border-b border-gray-200 pb-1 mb-4">
-                Technical Skills
+              <h2 className="text-lg font-bold text-sky-800 uppercase border-b border-gray-200 pb-1 mb-4">
+                Skills
               </h2>
               <div className="space-y-4">
                 <div>
-                  <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Frontend</h4>
+                  <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Core Sales Operations</h4>
                   <div className="flex flex-wrap gap-1">
-                    {['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Three.js', 'GSAP'].map(s => (
+                    {['CRM Hygiene', 'Lead Qualification', 'Pipeline Management', 'Forecast Support', 'Proposal Follow-Ups'].map(s => (
                       <span key={s} className="text-xs bg-gray-100 text-gray-700 px-2 py-1 rounded">{s}</span>
                     ))}
                   </div>
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Backend</h4>
+                  <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">AI & Automation</h4>
                   <div className="flex flex-wrap gap-1">
-                    {['Node.js', 'Express.js', 'WebSockets', 'REST APIs', 'Microservices'].map(s => (
+                    {['ChatGPT', 'Claude', 'Gemini', 'Zapier', 'Make', 'Google Apps Script', 'Prompt Engineering'].map(s => (
                       <span key={s} className="text-xs bg-gray-100 text-gray-700 px-2 py-1 rounded">{s}</span>
                     ))}
                   </div>
                 </div>
                 <div>
-                   <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Database</h4>
+                   <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Analytics & Operations</h4>
                    <div className="flex flex-wrap gap-1">
-                      {['MongoDB', 'MySQL', 'Redis', 'Mongoose'].map(s => (
+                      {['Excel', 'Google Sheets', 'Looker Studio', 'KPI Reporting', 'Process Documentation', 'SOP Design'].map(s => (
                         <span key={s} className="text-xs bg-gray-100 text-gray-700 px-2 py-1 rounded">{s}</span>
                       ))}
                    </div>
                 </div>
                  <div>
-                   <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Tools & Others</h4>
+                   <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Transferable Technical Foundation</h4>
                    <div className="flex flex-wrap gap-1">
-                      {['Docker', 'AWS', 'Git', 'Generative AI', 'Python'].map(s => (
+                      {['API Integrations', 'Basic SQL', 'Python Scripting', 'System Thinking', 'Cross-Functional Collaboration'].map(s => (
                         <span key={s} className="text-xs bg-gray-100 text-gray-700 px-2 py-1 rounded">{s}</span>
                       ))}
                    </div>
@@ -187,7 +164,7 @@ export default function ResumePage() {
 
             {/* Achievements */}
             <section>
-               <h2 className="text-lg font-bold text-green-800 uppercase border-b border-gray-200 pb-1 mb-4">
+              <h2 className="text-lg font-bold text-sky-800 uppercase border-b border-gray-200 pb-1 mb-4">
                   Achievements
                </h2>
                <div className="space-y-3">
@@ -211,7 +188,7 @@ export default function ResumePage() {
              
              {/* Languages */}
              <section>
-               <h2 className="text-lg font-bold text-green-800 uppercase border-b border-gray-200 pb-1 mb-4">
+              <h2 className="text-lg font-bold text-sky-800 uppercase border-b border-gray-200 pb-1 mb-4">
                   Languages
                </h2>
                <ul className="text-sm text-gray-600 space-y-1">

@@ -8,24 +8,20 @@ import FloatingSkills from './3d/FloatingSkills'
 
 const skillCategories = [
   {
-    title: "Frontend",
-    skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Three.js", "GSAP", "Framer Motion"]
+    title: "AI & Automation Tools",
+    skills: ["ChatGPT", "Claude", "Gemini", "Zapier", "Make", "Google Apps Script"]
   },
   {
-    title: "Backend",
-    skills: ["Node.js", "Express.js", "WebSockets", "Socket.io", "Microservices", "REST APIs"]
+    title: "Sales & Business Skills",
+    skills: ["Lead Qualification", "Client Communication", "Negotiation", "Proposal Writing", "Pipeline Tracking", "Client Retention"]
   },
   {
-    title: "Database",
-    skills: ["MongoDB", "MySQL", "Redis", "Mongoose"]
+    title: "Business Analytics",
+    skills: ["Excel", "Google Sheets", "Looker Studio", "KPI Reporting", "Funnel Analysis", "A/B Thinking"]
   },
   {
-    title: "DevOps & Tools",
-    skills: ["Docker", "AWS (EC2)", "Git", "Nginx", "CI/CD", "Postman"]
-  },
-  {
-    title: "Other",
-    skills: ["Python", "Generative AI", "LangChain", "DSA", "OOP"]
+    title: "Operations & Collaboration",
+    skills: ["Process Documentation", "Team Coordination", "Stakeholder Communication", "Ownership", "Problem Solving", "Execution"]
   }
 ]
 
@@ -60,7 +56,7 @@ export default function Skills() {
         
         <div className="max-w-6xl mx-auto relative z-10">
             <h2 className="text-4xl md:text-5xl font-bold font-display text-white text-center mb-16">
-                Technical <span className="text-primary">Skills</span>
+              Skills & <span className="text-primary">Capabilities</span>
             </h2>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

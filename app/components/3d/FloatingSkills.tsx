@@ -46,13 +46,13 @@ export default function FloatingSkills() {
         <Canvas camera={{ position: [0, 0, 8], fov: 60 }} gl={{ alpha: true }}>
             <ambientLight intensity={0.5} />
             <pointLight position={[10, 10, 10]} />
-            <SkillOrb position={[0, 0, 0]} color="#61DAFB" label="React" />
-            <SkillOrb position={[-3, 1.5, -2]} color="#000000" label="Next.js" />
+            <SkillOrb position={[0, 0, 0]} color="#10A37F" label="AI" />
+            <SkillOrb position={[-3, 1.5, -2]} color="#4F46E5" label="CRM" />
             <SkillOrb position={[3, -1.5, -2]} color="#339933" label="Node.js" />
-            <SkillOrb position={[-2, -2.5, 0]} color="#F7DF1E" label="JS" />
-            <SkillOrb position={[2, 2.5, 0]} color="#3178C6" label="TS" />
-            <SkillOrb position={[0, 3, -4]} color="#00D9FF" label="Three.js" />
-            <SkillOrb position={[0, -3, -4]} color="#FF6B35" label="Git" />
+            <SkillOrb position={[-2, -2.5, 0]} color="#F59E0B" label="Sales" />
+            <SkillOrb position={[2, 2.5, 0]} color="#0EA5E9" label="Excel" />
+            <SkillOrb position={[0, 3, -4]} color="#8B5CF6" label="APIs" />
+            <SkillOrb position={[0, -3, -4]} color="#EF4444" label="Ops" />
         </Canvas>
     </div>
   )

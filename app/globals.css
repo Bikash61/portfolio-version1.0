@@ -1,27 +1,32 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #C0B87A;
-  --color-secondary: #427A43;
-  --color-accent: #005F02;
-  --color-dark: #011403;
-  --color-dark-lighter: #022405;
-  --color-cream: #F2E3BB;
+  --color-primary: #38bdf8;
+  --color-secondary: #1e293b;
+  --color-accent: #22c55e;
+  --color-dark: #0f172a;
+  --color-dark-lighter: #1e293b;
+  --color-cream: #e2e8f0;
   
-  --font-display: var(--font-playfair);
-  --font-body: var(--font-syne);
-  --font-code: var(--font-jetbrains);
+  --font-display: var(--font-outfit);
+  --font-body: var(--font-jakarta);
+  --font-code: var(--font-ibm-plex-mono);
 }
 
 :root {
-  --background: #011403;
-  --foreground: #F2E3BB;
+  --background: #0f172a;
+  --foreground: #e2e8f0;
 }
 
 body {
   background-color: var(--background);
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.16), transparent 32%),
+    radial-gradient(circle at 85% 10%, rgba(34, 197, 94, 0.14), transparent 36%),
+    radial-gradient(circle at 50% 100%, rgba(56, 189, 248, 0.08), transparent 40%);
   color: var(--foreground);
   font-family: var(--font-body), sans-serif;
+  line-height: 1.55;
   overflow-x: hidden;
 }
 
@@ -63,12 +68,6 @@ html.lenis, html.lenis body {
 
 .lenis.lenis-scrolling iframe {
   pointer-events: none;
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 /* Print Styles for Resume */

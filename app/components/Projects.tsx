@@ -15,30 +15,30 @@ import Image from 'next/image'
 
 const projects = [
   {
-    title: "Build Nexus",
-    description: "A software development company product.",
-    tech: ["Next.js", "React", "Node.js"],
+        title: "AI-Assisted Prospecting System",
+        description: "Built a repeatable outreach workflow using AI research prompts, qualification criteria, and follow-up templates for faster pipeline generation.",
+        tech: ["Prompt Engineering", "CRM Workflow", "Sales Ops"],
     repo: "https://github.com/smartbizhelper/nexus",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop"
   },
   {
-    title: "Inventory Management",
-    description: "Full-featured inventory management system with CRUD operations.",
-    tech: ["Jupyter Notebook", "Python", "Data Analysis"],
+        title: "Automated Weekly Reporting Stack",
+        description: "Designed a reporting flow that consolidates raw updates into stakeholder-ready summaries and KPI snapshots.",
+        tech: ["Google Sheets", "Automation", "Business Analytics"],
     repo: "https://github.com/Bikash61/Inventory-Management-System",
     image: "https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=2070&auto=format&fit=crop"
   },
   {
-    title: "Movie Recommendation",
-    description: "AI-powered movie recommendation engine using machine learning algorithms.",
-    tech: ["Jupyter Notebook", "ML", "Python"],
+        title: "Customer Follow-up Automation",
+        description: "Created automated follow-up logic for warm leads and active clients, reducing missed conversations and manual reminders.",
+        tech: ["Zapier", "Email Sequencing", "Client Success"],
     repo: "https://github.com/Bikash61/Final-movie-recommend-system",
     image: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2025&auto=format&fit=crop"
   },
   {
-    title: "Python Projects",
-    description: "Collection of Python projects showcasing various concepts.",
-    tech: ["Python", "Jupyter"],
+        title: "Knowledge Base for Sales Enablement",
+        description: "Built a practical playbook repository for objections, messaging, and onboarding so new team members ramp up quickly.",
+        tech: ["Process Docs", "Enablement", "Team Training"],
     repo: "https://github.com/Bikash61/Python-Projects",
     image: "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=2664&auto=format&fit=crop"
   }
@@ -69,7 +69,7 @@ export default function Projects() {
   return (
     <section id="projects" ref={container} className="py-24 px-4 relative bg-dark overflow-hidden">
         <h2 className="section-title text-4xl md:text-5xl font-bold font-display text-white text-center mb-16">
-            Featured <span className="text-secondary">Projects</span>
+            Featured <span className="text-secondary">Case Studies</span>
         </h2>
 
         <div className="max-w-7xl mx-auto px-4">
@@ -129,7 +129,7 @@ export default function Projects() {
                                     target="_blank" 
                                     className="w-full flex items-center justify-center gap-2 py-3 md:py-4 bg-white/5 hover:bg-primary hover:text-dark text-white rounded-xl transition-all duration-300 font-bold text-sm border border-white/5 group-hover:border-primary/30"
                                 >
-                                    <Github size={18} /> View Source Code
+                                    <Github size={18} /> View Details
                                 </a>
                             </div>
                         </div>

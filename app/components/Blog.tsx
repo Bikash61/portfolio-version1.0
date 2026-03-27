@@ -37,7 +37,7 @@ export default function Blog() {
     <section id="blog" ref={container} className="py-24 px-6 relative bg-dark">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl md:text-5xl font-bold font-display text-white text-center mb-16">
-            Latest <span className="text-secondary">Articles</span>
+            Latest <span className="text-secondary">Insights</span>
         </h2>
 
         <div className="grid md:grid-cols-3 gap-8">
