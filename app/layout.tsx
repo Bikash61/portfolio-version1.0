@@ -1,55 +1,70 @@
-import type { Metadata } from 'next'
-import { Outfit, Plus_Jakarta_Sans, IBM_Plex_Mono } from 'next/font/google'
+import type { Metadata, Viewport } from 'next'
+import { Geist, Geist_Mono } from 'next/font/google'
+import { site } from '@/content/site'
+import { SiteHeader } from '@/components/site-header'
+import { SiteFooter } from '@/components/site-footer'
+import { themeInitScript } from '@/components/theme-toggle'
+import { JsonLd } from '@/components/json-ld'
+import { personJsonLd, websiteJsonLd } from '@/lib/seo'
 import './globals.css'
-import '@/styles/animations.css'
-import SmoothScroller from './components/SmoothScroller'
-import Navigation from './components/Navigation'
 
-const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' })
-const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakarta' })
-const ibmPlexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-ibm-plex-mono' })
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://your-domain.vercel.app'
+const geistSans = Geist({ subsets: ['latin'], variable: '--font-geist-sans', display: 'swap' })
+const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono', display: 'swap' })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: 'Bikash Bashyal | Sales Operations & Growth Partner',
-  description: 'Portfolio of Bikash Bashyal - Sales Operations and Growth professional leveraging AI and automation for pipeline, reporting, and business execution.',
-  keywords: ['Sales Operations', 'Growth Partner', 'Business Operations', 'AI Automation', 'CRM', 'Nepal', 'Bikash Bashyal'],
-  alternates: {
-    canonical: '/',
+  metadataBase: new URL(site.url),
+  title: {
+    default: site.seo.title,
+    template: `%s — ${site.name}`,
   },
-  authors: [{ name: 'Bikash Bashyal' }],
-  creator: 'Bikash Bashyal',
+  description: site.seo.description,
+  applicationName: site.name,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
-    locale: 'en_US',
+    locale: site.locale,
     url: '/',
-    title: 'Bikash Bashyal | Sales Operations & Growth Partner',
-    description: 'Sales Operations and Growth profile using AI and automation to improve business execution.',
-    siteName: 'Bikash Bashyal Portfolio',
+    siteName: site.name,
+    title: site.seo.title,
+    description: site.seo.description,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Bikash Bashyal | Sales Operations & Growth Partner',
-    description: 'Sales Operations and Growth profile using AI and automation to improve business execution.',
+    title: site.seo.title,
+    description: site.seo.description,
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  robots: { index: true, follow: true },
+  formatDetection: { telephone: false },
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#fafaf9' },
+    { media: '(prefers-color-scheme: dark)', color: '#0a0a0b' },
+  ],
+}
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${outfit.variable} ${jakarta.variable} ${ibmPlexMono.variable}`}>
-      <body className="bg-dark text-white font-sans overflow-x-hidden antialiased">
-        <SmoothScroller />
-        <Navigation />
-        <main>{children}</main>
+    <html lang="en-AU" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
+      <body className="min-h-dvh bg-bg text-fg">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-fg focus:px-4 focus:py-2 focus:text-sm focus:text-bg"
+        >
+          Skip to content
+        </a>
+        <SiteHeader />
+        <main id="main" tabIndex={-1} className="outline-none">
+          {children}
+        </main>
+        <SiteFooter />
+        <JsonLd data={[personJsonLd(), websiteJsonLd()]} />
       </body>
     </html>
   )
