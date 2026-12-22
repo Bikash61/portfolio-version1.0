@@ -1,26 +1,25 @@
-import Hero from './components/Hero'
-import About from './components/About'
-import Experience from './components/Experience'
-import Skills from './components/Skills'
-import Achievements from './components/Achievements'
-import Blog from './components/Blog'
-import Contact from './components/Contact'
+import { Hero } from '@/components/sections/hero'
+import { Work } from '@/components/sections/work'
+import { About } from '@/components/sections/about'
+import { NextChapter } from '@/components/sections/next-chapter'
+import { Approach } from '@/components/sections/approach'
+import { Expertise } from '@/components/sections/expertise'
+import { Journey } from '@/components/sections/journey'
+import { JournalPreview } from '@/components/sections/journal-preview'
+import { Contact } from '@/components/sections/contact'
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col">
+    <>
       <Hero />
+      <Work />
       <About />
-      <Experience />
-      <Skills />
-      <Achievements />
-      <Blog />
+      <NextChapter />
+      <Approach />
+      <Expertise />
+      <Journey />
+      <JournalPreview />
       <Contact />
-      
-      <footer className="py-8 text-center text-gray-500 text-sm bg-dark font-code border-t border-white/5">
-        <p>© {new Date().getFullYear()} Bikash Bashyal. All rights reserved.</p>
-        <p className="mt-2">Growth-minded professional blending business execution with AI and automation.</p>
-      </footer>
-    </div>
+    </>
   )
 }

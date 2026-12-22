@@ -1,30 +1,32 @@
 import type { MetadataRoute } from 'next'
-import { BLOG_POSTS } from '@/data/blog'
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://your-domain.vercel.app'
+import { projects } from '@/content/projects'
+import { getAllPosts } from '@/lib/journal'
+import { absoluteUrl } from '@/lib/seo'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes: MetadataRoute.Sitemap = [
+  const posts = getAllPosts()
+  const latestPost = posts[0]?.date
+
+  return [
+    { url: absoluteUrl('/'), changeFrequency: 'monthly', priority: 1 },
+    { url: absoluteUrl('/work'), changeFrequency: 'monthly', priority: 0.9 },
+    ...projects.map((p) => ({
+      url: absoluteUrl(`/work/${p.slug}`),
+      changeFrequency: 'monthly' as const,
+      priority: p.featured ? 0.9 : 0.8,
+    })),
+    { url: absoluteUrl('/resume'), changeFrequency: 'monthly', priority: 0.8 },
     {
-      url: siteUrl,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
+      url: absoluteUrl('/journal'),
+      ...(latestPost ? { lastModified: new Date(latestPost) } : {}),
+      changeFrequency: 'weekly',
+      priority: 0.7,
     },
-    {
-      url: `${siteUrl}/resume`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.9,
-    },
+    ...posts.map((p) => ({
+      url: absoluteUrl(`/journal/${p.slug}`),
+      lastModified: new Date(p.date),
+      changeFrequency: 'yearly' as const,
+      priority: 0.6,
+    })),
   ]
-
-  const blogRoutes: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
-    url: `${siteUrl}/blog/${post.id}`,
-    lastModified: new Date(post.date),
-    changeFrequency: 'monthly',
-    priority: 0.7,
-  }))
-
-  return [...staticRoutes, ...blogRoutes]
 }
